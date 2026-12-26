@@ -17,7 +17,7 @@ src/
 └── reports/              Módulo de reportes
 ```
 
-Cada módulo sigue la misma estructura. Ver [`Arquitectura`](../architecture/overview.md).
+Cada módulo sigue la misma estructura. Ver [`Arquitectura`](../architecture/architecture.md).
 
 ## Comandos útiles
 

@@ -39,7 +39,7 @@ Inventory API es un sistema REST para gestionar inventario en cadenas de bodegas
 - **Products**: Catálogo de productos
 - **Users**: Gestión de usuarios
 
-Ver más en [`Arquitectura`](../architecture/overview.md).
+Ver más en [`Arquitectura`](../architecture/architecture.md).
 
 ## Base de datos
 
